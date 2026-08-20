@@ -1,0 +1,19 @@
+﻿{
+  "student_id": "S1042",
+  "generated_at": "2026-08-15T14:32:00Z",
+  "overall_mastery": "Emerging (40%)",
+  "concept_gaps": [
+    { "bloom_level": "Apply", "concept": "Using quadratic formula", "severity": "High", "root_cause": "Missing division by 2a — denominator error", "remediation_type": "Worked Example + Analogical Scaffolding" },
+    { "bloom_level": "Analyze", "concept": "Discriminant interpretation", "severity": "High", "root_cause": "Confusion between D>0, D=0, D<0 outcomes", "remediation_type": "Concept Map + Diagnostic Question Set" },
+    { "bloom_level": "Evaluate", "concept": "Choosing optimal solution method", "severity": "Medium", "root_cause": "Prerequisite gap blocking higher-order reasoning", "remediation_type": "Hold until Analyze level mastered" }
+  ],
+  "remediation_plan": {
+    "step_1": { "activity": "Worked example: derive quadratic formula from ax^2+bx+c=0", "resource_type": "Scaffolded worksheet", "estimated_time": "20 min" },
+    "step_2": { "activity": "Discriminant decision tree: classify root type from D value", "resource_type": "Visual concept map + 5 practice questions", "estimated_time": "15 min" },
+    "step_3": { "activity": "Re-assessment on Q03 & Q04 variants", "resource_type": "Diagnostic quiz (3 questions)", "estimated_time": "10 min" }
+  },
+  "teacher_report": {
+    "flag_for_review": true,
+    "recommended_intervention": "One-on-one session on discriminant concept before next class test"
+  }
+}
